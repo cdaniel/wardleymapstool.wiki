@@ -1,3 +1,20 @@
+## Before you start - Stormpath
+[Stormpath Account](https://api.stormpath.com/register) - Stormpath is a service that provides user management and have a very reasonable free quota. It is necessary to register in the service and get API keys. Free quota is very reasonable.
+Please be aware that Google+ social login requires additional stormpath configuration and will not work out of the box.
+
+## Docker
+This is useful if you want to just try the tool out and get it running in your environment in no time. Follow steps listed below:
+
+    git clone https://github.com/cdaniel/wardleymapstool.git
+    cd wardleymapstool
+    $EDITOR server/config/stormpathconfig.js # <- put your stormpath keys there
+    docker build -t wmaps/init .
+    docker run -p 8080:8080 -t  -i wmaps/init
+
+and then enjoy the tool in your browser: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+
+## Development setup - manual install
+
 ### Prerequisities - trivial
 1. Linux
 2. MongoDB
@@ -6,9 +23,6 @@
 
 ### Prerequisities - less trivial
 5. Cairo - it is used to render the map on a server. node-canvas module binds node.js to this library, so it is necessary to have it installed (it is installed on many, if not all, desktop installations, but if you want to get it on server, you may to follow [those instructions](https://github.com/Automattic/node-canvas/wiki/_pages)).
-
-### Prerequisities - 3rd party
-6. [Stormpath Account](https://api.stormpath.com/register) - Stormpath is a service that provides user management and have a very reasonable free quota.
 
 ### Running the tool
 1. Checkout the code.
