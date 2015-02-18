@@ -15,7 +15,7 @@ For the ease of development, you can choose to skip all user account features. T
 In this mode, all maps will be saved with the USERID of the process running the server.
 
 ### Custom
-You can write your own user-provider, say for corporate directory integration. Details at [custom-user-provider]
+You can write your own user-provider, say for corporate directory integration. Details shortly
 
 
 ## Docker
