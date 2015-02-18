@@ -1,6 +1,22 @@
-## Before you start - Stormpath
-[Stormpath Account](https://api.stormpath.com/register) - Stormpath is a service that provides user management and have a very reasonable free quota. It is necessary to register in the service and get API keys. Free quota is very reasonable.
-Please be aware that Google+ social login requires additional stormpath configuration and will not work out of the box.
+## User accounts
+
+Three options exist for managing user accounts; [Stormpath](https://api.stormpath.com/), "dev-only", custom.
+
+###Stormpath
+Out of the box, wardleymapstool is setup to use [Stormpath](https://api.stormpath.com/), a service that provides full user management (and has have a very reasonable free quota). To use this, it's necessary to [register](https://api.stormpath.com/register) your own account, and configure the API keys. Please be aware that Google+ social login requires additional stormpath configuration and will not work out of the box.
+
+### "dev-only"
+For the ease of development, you can choose to skip all user account features. To configure this option create a top level `config.json` with the value
+
+    {
+        "userProvider": "os"
+    }
+
+In this mode, all maps will be saved with the USERID of the process running the server.
+
+### Custom
+You can write your own user-provider, say for corporate directory integration. Details at [custom-user-provider]
+
 
 ## Docker
 This is useful if you want to just try the tool out and get it running in your environment in no time. Follow steps listed below:
