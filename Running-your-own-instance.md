@@ -37,9 +37,6 @@ and then enjoy the tool in your browser: [http://127.0.0.1:8080/](http://127.0.0
 3. Node.js
 4. 2GB of free space
 
-### Prerequisities - less trivial
-5. Cairo - it is used to render the map on a server. node-canvas module binds node.js to this library, so it is necessary to have it installed (it is installed on many, if not all, desktop installations, but if you want to get it on server, you may to follow [those instructions](https://github.com/Automattic/node-canvas/wiki/_pages)).
-
 ### Running the tool
 1. Checkout the code.
 2. Modify `server/config/mongodbdata.js` and put there a connection string that allows for mongodb access. This step may be optional if you use out-of-the-box MongoDB, because default connection strings points to a default instance of MongoDB.
