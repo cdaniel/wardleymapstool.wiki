@@ -27,7 +27,9 @@ This is useful if you want to just try the tool out and get it running in your e
     docker build -t wmaps/init .
     docker run -p 8080:8080 -t  -i wmaps/init
 
-and then enjoy the tool in your browser: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+and then wait around 30 seconds to let the mongodb start and enjoy the tool in your browser: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+
+*Note:* the docker image is delivered only as a shortcut to get things running. It does always contains the latest state of development, and make take up to 20GB.
 
 ## Development setup - manual install
 
