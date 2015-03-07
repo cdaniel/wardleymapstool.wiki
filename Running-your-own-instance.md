@@ -31,9 +31,18 @@ and then wait around 30 seconds to let the mongodb start (the output should be l
 [[StartupSequence.png]]
 
 
-And enjoy the tool in your browser: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
+The tool should be available in your browser: [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
 
-*Note:* the docker image is delivered only as a shortcut to get things running. It does always contains the latest state of development, and make take up to 20GB.
+### Notes about using docker
+* building docker image requires up to 20 GB of storage. That's the price for isolation.
+* the tool docker images are not published anywhere. They will be built on your machine using the sources that you've checked out. Therefore you should ensure that your repo is up to date:
+
+    `git pull origin master`
+* Docker caches a lot of things, so updated sources may not be reflected in the build, so you should disable cache during builds.
+
+    `docker build --no-cache -t wmaps/init .`
+* The tool is running on 8080. Your firewall may be blocking this port.
+* The tool was successfully run on Fedora 21 and Ubuntu Vivid Vervet.
 
 ## Development setup - manual install
 
