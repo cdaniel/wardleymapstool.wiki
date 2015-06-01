@@ -58,3 +58,10 @@ The tool should be available in your browser: [http://127.0.0.1:8080/](http://12
 3. Modify `server/config/stormpathconfig.js` and put there your Stormpath credentials. This is a must have if you want anyone to be able to login into your service.
 4. Run `npm start` and enjoy the tool at `http://127.0.0.1:8080`
 5. Run `npm tests` to run tests.
+
+## Using npm
+This is the simplest approach to get the tool running. It may be slightly out of date, but it gives you a decent experience almost immediately:
+1. Install Python 2.7.10 or greater (this is optional if you are using a distro npm)
+2. Run `npm install wardleymaptool`
+3. Start mongoDB
+4. run `npm start`
