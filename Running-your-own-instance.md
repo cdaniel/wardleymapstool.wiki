@@ -46,10 +46,11 @@ The tool should be available in your browser: [http://127.0.0.1:8080/](http://12
 
 ## Running the tool via npm
 This is the simplest approach to get the tool running. The tool may be slightly out of date, but it gives you a decent experience almost immediately:
+
 1. Install Python 2.7.10 or greater (this is optional if you are using a distro-packaged npm)
 2. Run `npm install wardleymaptool`
 3. Start mongoDB
-4. run `npm start`
+4. Run `npm start`
 
 ## Development setup - manual install
 
