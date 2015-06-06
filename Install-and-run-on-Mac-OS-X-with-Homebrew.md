@@ -1,9 +1,15 @@
 First you need Xcode and Xcode command line tools.
 
+To install [Homebrew](http://brew.sh), use this command:
+
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Then, with Homebrew installed, install the needed packages:
+
 ```
 brew install mongodb
-mongod --config /usr/local/etc/mongod.conf
-
 brew install nodejs
 npm install express
 npm install log4js
@@ -12,7 +18,11 @@ npm install d3
 npm install xmldom
 npm install underscore
 npm install jade
+```
 
+Clone the WardleyMapsTool.
+
+```
 git clone git@github.com:cdaniel/wardleymapstool.git
 cd wardleymapstool
 cat > config.json << EOF
@@ -20,7 +30,12 @@ cat > config.json << EOF
     "userProvider": "os"
 }
 EOF
+```
 
+Start MongoDB manually (unless you enabled it through launchd as suggested), and this tool:
+
+```
+mongod --config /usr/local/etc/mongod.conf
 npm start
 ```
 
