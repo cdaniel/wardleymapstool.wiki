@@ -16,6 +16,9 @@ npm install jade
 git clone git@github.com:cdaniel/wardleymapstool.git
 cd wardleymapstool
 cat > config.json << EOF
+{
+    "userProvider": "os"
+}
 EOF
 
 npm start
@@ -37,4 +40,3 @@ If you see a log like the following, it should be running:
 [2015-06-06 21:01:44.245] [INFO] console - WARNING : auth disabled
 [2015-06-06 21:01:44.251] [INFO] console - Sat Jun 06 2015 21:01:44 GMT+0300 (EEST): Node server started on 0.0.0.0:8080 ...
 ```
-
