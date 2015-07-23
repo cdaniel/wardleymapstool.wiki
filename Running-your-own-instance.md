@@ -66,3 +66,13 @@ This is the simplest approach to get the tool running. The tool may be slightly 
 3. Modify `server/config/stormpathconfig.js` and put there your Stormpath credentials. This is a must have if you want anyone to be able to login into your service.
 4. Run `npm start` and enjoy the tool at `http://127.0.0.1:8080`
 5. Run `npm tests` to run tests.
+
+### SSL
+It is necessary to put a crt and key file in the main folder of the application (next to `config.json`), and then to add in `config.json` following entry:
+	
+    "ssl" : {
+        "key" : "ssl.key",
+        "cert" : "ssl.crt"
+     }
+
+Note that the service will start on port `8443` instead of `8080`.
